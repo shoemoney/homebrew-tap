@@ -1,20 +1,22 @@
+# Release template: dist/homebrew/render.py fills every @...@ placeholder.
+# Rendered as an artifact only; publishing a tap requires the owner's decision.
 class Squad < Formula
   desc "Terminal chat room for multiple language models through OpenRouter"
   homepage "https://github.com/shoemoney/squad"
-  version "0.1.0"
+  version "0.2.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/shoemoney/squad/releases/download/v0.1.0/squad-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "112cff9d68debb55604a94592e42d1decb774f00e6d4469878e52467023d43de"
+      url "https://github.com/shoemoney/squad/releases/download/v0.2.1/squad-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "a2e99f9fa7814bc3326e7b0ba6d2a8e9f6276e04cd6ffc2655692484c2a73612"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/shoemoney/squad/releases/download/v0.1.0/squad-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "8af8b111115d43503c2da136997e7ebe037628dafdd4314f3110608da5b766c8"
+      url "https://github.com/shoemoney/squad/releases/download/v0.2.1/squad-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "efca7a08574d2f456bf47430e13f0d12e880eff6e53570606da5fbb967136362"
     end
   end
 
