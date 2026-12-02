@@ -3,20 +3,20 @@
 class Squad < Formula
   desc "Terminal chat room for multiple language models through OpenRouter"
   homepage "https://github.com/shoemoney/squad"
-  version "0.6.0"
+  version "0.7.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/shoemoney/squad/releases/download/v0.6.0/squad-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "480d383f6277761dea2fbe9460dc4d0b7bccc87b21fc3b4e77c1eee797f1337a"
+      url "https://github.com/shoemoney/squad/releases/download/v0.7.0/squad-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "d37f679dde4afc211405d05a40d792235652b30f56e54c15801b833f4ea097a4"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/shoemoney/squad/releases/download/v0.6.0/squad-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "d7de6c9394f24e5eca1adedb98e17a97f625fae781dd6fdd6f6a694428075697"
+      url "https://github.com/shoemoney/squad/releases/download/v0.7.0/squad-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "5555dbce951cf8994307a860679c2ab88f606fc1cf274a45ffe225ea75d70b52"
     end
   end
 
