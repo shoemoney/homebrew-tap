@@ -8,8 +8,8 @@ class Squad < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/shoemoney/squad/releases/download/v0.7.0/squad-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "d37f679dde4afc211405d05a40d792235652b30f56e54c15801b833f4ea097a4"
+      url "https://github.com/shoemoney/squad/archive/refs/tags/v0.8.0.tar.gz"
+      sha256 "51472dd44169cfe974606c31a62a09d7245fee5e8fd9d14cc7abfd2decfbb547"
     end
   end
 
