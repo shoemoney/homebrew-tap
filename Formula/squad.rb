@@ -3,20 +3,20 @@
 class Squad < Formula
   desc "Several OpenRouter models write a PRD for your idea, then one combines them"
   homepage "https://github.com/shoemoney/squad"
-  version "1.0.0"
+  version "1.0.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/shoemoney/squad/releases/download/v1.0.0/squad-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "736982d97e05a561369c590c4ed6728158424c5901374919c1320304a010862b"
+      url "https://github.com/shoemoney/squad/releases/download/v1.0.1/squad-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "49f99cdd184ae96a99a7ae1ffc72ac9057d413ae9583bde5849b6a87b42f49e2"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/shoemoney/squad/releases/download/v1.0.0/squad-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "0a0c939046b3ccc33e3067e07be5bf98e5b325176b2d2be00c032fa7e783bcde"
+      url "https://github.com/shoemoney/squad/releases/download/v1.0.1/squad-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "73446a85b879d19587b193732487ce1ec904b330e3a4a4a71eaf9c774580fbde"
     end
   end
 
